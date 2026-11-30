@@ -1,0 +1,116 @@
+🌊 FloodMon – Smart Flood & Pollution Alert System
+
+Team Innovexa | Chennai Institute of Technology
+
+FloodMon is a proposed affordable smart flood-risk and water-pollution alert system designed for flood-prone areas of Velachery, Chennai. The system monitors water levels and selected water-quality indicators, processes sensor readings using a microcontroller, and provides alerts through a buzzer, Tamil voice messages and remote communication.
+
+---
+
+🎯 Objective
+
+To provide timely, street-level flood-risk awareness and possible water-pollution alerts to residents, helping them make safer travel and preparedness decisions.
+
+🚨 Problem Statement
+
+Residents in flood-prone areas may not receive timely, understandable street-level warnings about rising floodwater and possible pollution. Power interruptions, delayed communication and language barriers can further limit access to warnings.
+
+💡 Proposed Solution
+
+FloodMon combines local sensors, a microcontroller-based monitoring system and multiple alert mechanisms to provide understandable warnings.
+
+⚙️ Features
+
+- 🌊 Water-level monitoring
+- 💧 Water-quality / pollution indicator monitoring
+- 🧠 ESP32-based sensor processing
+- 🔔 Local buzzer alert
+- 🗣️ Tamil voice alert
+- 📡 LoRa / NB-IoT remote communication option
+- ☀️ Solar-powered charging system
+- 🔋 Battery backup during power interruptions
+
+🧰 Hardware Components
+
+- ESP32 Microcontroller
+- Water-Level Sensor
+- Water-Quality Sensor
+- LoRa SX1278 Module (proposed)
+- DFPlayer Mini Voice Module
+- Speaker
+- Buzzer
+- Solar Panel
+- TP4056 Charging Module
+- 18650 Li-ion Battery
+- 5V Boost Converter
+
+Component selection and wiring are subject to testing and finalization.
+
+💻 Software & Tools
+
+- Arduino IDE
+- Embedded C / Arduino Programming
+- ESP32 Firmware
+- Sensor Calibration
+- Threshold-Based Alert Logic
+- Serial Monitor
+
+🔄 Working Principle
+
+1. Sensors monitor water level and selected water-quality indicators.
+2. The ESP32 receives the sensor readings.
+3. The controller compares the readings with configured thresholds.
+4. If an alert condition is detected, the system activates the buzzer and Tamil voice warning.
+5. A remote alert can be transmitted through the communication module.
+6. The system continues monitoring the environment.
+7. Solar power and battery storage are intended to support operation during power interruptions.
+
+🏗️ System Architecture
+
+Sensing Layer: Water-level and water-quality sensors.
+
+Control Layer: ESP32 microcontroller processes sensor readings.
+
+Alert Layer: Buzzer, Tamil voice output and remote communication.
+
+Power Layer: Solar panel, charge controller and battery storage.
+
+📌 Project Scope
+
+The project focuses on affordable street-level flood-risk awareness and selected water-quality monitoring for flood-prone areas of Velachery, Chennai.
+
+🔬 Testing Plan
+
+- Verify water-level sensor readings.
+- Validate water-quality indicator readings.
+- Test alert threshold operation.
+- Test buzzer and Tamil voice playback.
+- Verify communication and alert delivery.
+- Test battery and solar operation during power interruptions.
+
+🚀 Future Enhancements
+
+- Live flood-monitoring dashboard
+- GPS-based location tracking
+- Mobile application integration
+- Cloud-based sensor data storage
+- Multiple monitoring stations
+- Improved sensor calibration
+- Real-time community alert system
+
+👥 Team Innovexa
+
+- Divya Dharshini
+- Harinie
+- Ragul
+
+Department: Computer Science and Engineering
+Institution: Chennai Institute of Technology
+Academic Year: 2026–2027
+
+---
+
+⚠️ FloodMon is an assistive warning system concept. It is not a substitute for official disaster warnings or evacuation instructions.
+
+---
+
+Developed as a Design Thinking project by Team Innovexa.
